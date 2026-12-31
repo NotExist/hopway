@@ -54,8 +54,10 @@ jobs:
           sys.exit(0 if ok else 1)
           PY
 
+      # archive: false(upload-artifact v7):直接上傳 APK 本身,下載時不再包一層 zip;
+      # artifact 名稱即檔名(此時 name 參數不使用)
       - uses: actions/upload-artifact@v7
         with:
-          name: ${{ env.APK_NAME }}
-          path: dist/*.apk
+          path: dist/${{ env.APK_NAME }}.apk
+          archive: false
           if-no-files-found: error
