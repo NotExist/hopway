@@ -50,3 +50,4 @@
 - 2026-10-04:全面改名 Hopway(顯示名、repo、package、module、applicationId `not.exist.hopway`、識別字串、APK 檔名);舊格式備份檔仍可匯入。舊 applicationId 的 debug 版需另行解除安裝。
 - 2026-10-04:本機資料夾改為 `/workspace/_self/hopway`、Claude 專案目錄改為 `~/.claude/projects/-workspace--self-hopway`(transcript 與記憶);舊路徑皆留符號連結以免中斷,確認無用後可刪。接續請 `cd /workspace/_self/hopway && claude -c`。
 - 2026-10-05:新增 SOCKS5 出口(Go `outbound` 介面抽出,SSH 連線池與 SOCKS5 各為一種實作;帳密選填、健康檢查量 RTT、明確拒絕回 RST/判定協定能力);編輯畫面可選類型;移除改名前匯出格式相容(user 指示)。
+- 2026-12-31:debug APK 改以 upload-artifact v7 `archive: false` 上傳(下載即 .apk,不再包 zip;artifact 名即檔名)。重新建置 `Hopway-0.1.0-debug-20261231-1957-9ed2311.apk`,SOCKS5 版本尚待實機測試。
